@@ -1,0 +1,11 @@
+.env
+/browser_data
+/cache
+/logs
+/.venv
+tools/browser_data
+tools/cache
+company.xlsx
+graph.png
+playwright_state.json
+tools/playwright_state.json

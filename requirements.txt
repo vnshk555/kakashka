@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langgraph
+
+requests
+trafilatura
+
+python-dotenv
+openai
+
+pydantic
+
+grandalf
